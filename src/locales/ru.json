@@ -8783,7 +8783,6 @@
   "banSystem": {
     "title": "Мониторинг банов",
     "subtitle": "Управление системой банов BedolagaBan",
-    "contactTelegram": "Написать в Telegram",
     "notConfigured": "Ban система не настроена",
     "configureHint": "Укажите BAN_SYSTEM_API_URL и BAN_SYSTEM_API_TOKEN в конфигурации",
     "loadError": "Не удалось загрузить данные",

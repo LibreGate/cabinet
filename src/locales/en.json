@@ -8661,7 +8661,6 @@
   "banSystem": {
     "title": "Ban Monitoring",
     "subtitle": "BedolagaBan system management",
-    "contactTelegram": "Write in Telegram",
     "notConfigured": "Ban system is not configured",
     "configureHint": "Set BAN_SYSTEM_API_URL and BAN_SYSTEM_API_TOKEN in configuration",
     "loadError": "Failed to load data",

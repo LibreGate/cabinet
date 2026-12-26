@@ -85,7 +85,7 @@ export function renderBrandingHtml(html: string, options: BrandingHtmlOptions): 
 
 export function brandingHtml(options: BrandingHtmlOptions): Plugin {
   return {
-    name: 'bedolaga:branding-html',
+    name: 'branding-html',
     transformIndexHtml: {
       order: 'pre',
       handler: (html) => renderBrandingHtml(html, options),
