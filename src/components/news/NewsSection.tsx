@@ -208,7 +208,7 @@ const FeaturedCard = memo(function FeaturedCard({ item, onClick }: FeaturedCardP
             </span>
           </div>
 
-          <h2 className="mb-3 max-w-[700px] break-words text-2xl font-extrabold leading-tight text-dark-50 transition-colors duration-300 group-hover:text-white sm:text-[28px]">
+          <h2 className="mb-3 max-w-[700px] break-words text-2xl font-extrabold leading-tight text-dark-50 sm:text-[28px]">
             {item.title}
           </h2>
 
@@ -295,7 +295,7 @@ const NewsCard = memo(function NewsCard({ item, index, onClick }: NewsCardProps)
             {item.tag && <TagBadge text={item.tag} color={color} />}
           </div>
 
-          <h3 className="mb-2.5 break-words text-[17px] font-bold leading-snug text-dark-100 transition-colors duration-300 group-hover:text-white">
+          <h3 className="mb-2.5 break-words text-[17px] font-bold leading-snug text-dark-100 transition-colors duration-300 group-hover:text-dark-50">
             {item.title}
           </h3>
 
