@@ -2,7 +2,7 @@
 /**
  * Собирает данные карты GEO-РФ для вкладки «Доступность → GEO».
  *
- * Вход (пути аргументами, по умолчанию — папка хендоффа бота `.claude/handoffs/geo/`):
+ * Вход (пути аргументами, все обязательны):
  *   1. ru-regions-lite.geojson — контуры 83 субъектов РФ (свойства shapeISO «RU-MOW», name по-русски);
  *      первоисточник — geoBoundaries RUS ADM1 (ODbL, © участники OpenStreetMap), упрощённые контуры.
  *   2. citycoords.json — «region|city» → [lat, lon] для городов пула сервиса bschekbot.
@@ -18,21 +18,18 @@
  *   geo-city-coords.json  — координаты городов как есть;
  *   geo-region-iso.json   — токен региона → код на карте (без префикса RU-).
  *
- * Запуск: node scripts/build-geo-map.mjs [geojson] [citycoords] [nodes] [extra-geojson]
+ * Запуск: node scripts/build-geo-map.mjs <geojson> <citycoords> <nodes> <extra-geojson>
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const HANDOFF = resolve(
-  process.env.HOME ?? '',
-  'PycharmProjects/remnawave-bedolaga-telegram-bot/.claude/handoffs/geo',
-);
-const [geojsonPath, coordsPath, nodesPath, extraPath] = [
-  process.argv[2] ?? resolve(HANDOFF, 'ru-regions-lite.geojson'),
-  process.argv[3] ?? resolve(HANDOFF, 'citycoords.json'),
-  process.argv[4] ?? resolve(HANDOFF, 'nodes.json'),
-  process.argv[5] ?? resolve(HANDOFF, 'ru-regions-extra.geojson'),
-];
+const [geojsonPath, coordsPath, nodesPath, extraPath] = process.argv.slice(2);
+if (!extraPath) {
+  console.error(
+    'Usage: node scripts/build-geo-map.mjs <geojson> <citycoords> <nodes> <extra-geojson>',
+  );
+  process.exit(1);
+}
 const OUT = resolve('src/components/admin/reachability/assets');
 
 /** Равновеликая коническая проекция Альберса — та же, что в geoProjection.ts. */

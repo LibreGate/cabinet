@@ -8972,7 +8972,6 @@
     "configureHint": "BAN_SYSTEM_API_URL و BAN_SYSTEM_API_TOKEN را در پیکربندی تنظیم کنید",
     "loadError": "بارگذاری داده‌ها ناموفق بود",
     "notConfigured": "سیستم مسدودسازی پیکربندی نشده",
-    "contactTelegram": "نوشتن در تلگرام",
     "tabs": {
       "dashboard": "آمار",
       "nodes": "گره‌ها",
@@ -9530,7 +9529,7 @@
     "shareGift": "به اشتراک گذاشتن هدیه",
     "shareModalActivateVia": "فعال‌سازی از طریق ربات:",
     "shareModalActivateViaCabinet": "از طریق کابین",
-    "shareText": "برای تو یک هدیهٔ Bedolaga VPN دارم، از همین‌جا فعالش کن:",
+    "shareText": "برای تو یک هدیه دارم، از همین‌جا فعالش کن:",
     "shareToastCopied": "لینک کپی شد",
     "statusActivated": "فعال شده",
     "statusAvailable": "قابل فعال‌سازی",

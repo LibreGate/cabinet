@@ -2,7 +2,7 @@
   "name": "cabinet-frontend",
   "private": true,
   "version": "1.84.0",
-  "description": "Remnawave Bedolaga Web App",
+  "description": "LibreGate Connect web cabinet",
   "license": "AGPL-3.0",
   "type": "module",
   "engines": {
